@@ -143,4 +143,6 @@ Documenta aquí qué se enlaza y cómo se mantiene sincronizado:
 
 - **Autor:** [jsersan](https://github.com/jsersan)
 - **Licencia:** `[Indicar licencia del repositorio, ej. MIT]`
+
+  
 ![Captura de pantalla 2025-02-01 a las 10 27 23](https://github.com/user-attachments/assets/63ee08c3-c517-4539-bf93-1e5a8885d238)
